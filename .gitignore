@@ -1,0 +1,15 @@
+node_modules/
+.env
+*.log
+dist/
+.next/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+ai_backend/models/*.bin
+ai_backend/models/*.pt
+ai_backend/models/*.safetensors
+.DS_Store
+Thumbs.db
